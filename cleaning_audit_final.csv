@@ -1,0 +1,5 @@
+step,rows_before,rows_after,rows_removed,rule
+1_exact_duplicates,340249,339116,1133,Drop exact duplicate rows
+2_remove_test_orders,339116,338205,911,Exclude is_test == True
+3_dedup_order_id,338205,335647,2558,Keep 1 row per order_id (prefer app over legacy_pos)
+4_filter_delivered,335647,316981,18666,Revenue/margin subset (excludes REFUNDED & CANCELLED)
