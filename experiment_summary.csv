@@ -1,0 +1,5 @@
+metric,unit,control_mean,treatment_mean,diff,ci_low,ci_high,lift_pct,p_value,significant_95
+Conversion,user,0.9599,0.964,0.0042,0.0005,0.0078,0.43,0.0257391652915414,YES
+Night orders/user,user,0.7477,0.849,0.1013,0.0702,0.1324,13.55,1.798353559675797e-10,YES
+AOV (GMV),order,567.1418,566.2574,-0.8844,-2.7735,1.0046,-0.16,0.3588105471354833,NO
+Margin proxy/order,order,94.2355,91.4498,-2.7858,-3.2106,-2.361,-2.96,8.401933132476412e-38,YES
