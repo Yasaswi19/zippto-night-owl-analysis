@@ -4,8 +4,8 @@ Working notes and analysis for the 16-week late-night delivery dataset (00:00–
 End-to-end analysis of Zippto's late-night delivery window (`00:00–04:00` IST) and free-delivery A/B test across 16 weeks.
 
 ## Quick Links
-- **Live Dashboard (Looker Studio):** [https://datastudio.google.com/reporting/145d91aa-4dfb-424f-86b4-85a126a332b1]
-- **Full Report (M1–M7):** [https://docs.google.com/document/d/1WrSQlQyMl3J8nDoU2WRfKivymscypUiCSG3YCT4qqno/edit?usp=drivesdk]
+- **Live Dashboard (Looker Studio):**https://datastudio.google.com/reporting/145d91aa-4dfb-424f-86b4-85a126a332b1
+- **Full Report (M1–M7):** https://docs.google.com/document/d/1WrSQlQyMl3J8nDoU2WRfKivymscypUiCSG3YCT4qqno/edit?usp=drivesdk
 - **CFO Memo (1-page):** `M6_CFO_Memo.md`
 - **AI Judgment & Verification:** `M7_AI_Judgment.md`
 
